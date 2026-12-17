@@ -1,10 +1,13 @@
 # Shinonome EDI & Attendance Portal: Vulnerable Japanese Legacy-Integration Lab
 
+> [!CAUTION]
+> **Purpose and disclaimer: intentionally vulnerable, for local training only.**
+> This is a local practice environment, **deliberately built with security vulnerabilities** for education and for validating in-house security testing (penetration testing). The insecure code is intentional and is not an example to follow.
+> **Do not use it in production**, and do not deploy it to any public or shared network. Run it on `127.0.0.1` only, and test only systems you own or are authorized to test.
+
 東雲商事 統合EDI・勤怠ポータル (Shinonome Shoji Integrated EDI & Attendance Portal) is a fictional Japanese enterprise portal. It is **intentionally vulnerable** and exists only for security training. It reflects flaws common in Japanese corporate systems: bulk CSV/XML processing with suppliers, Shift_JIS ↔ UTF-8 legacy integrations, strict approval workflows, and "simple login" shortcuts added for on-prem/cloud hybrid setups.
 
-> **Warning:** Run it on `127.0.0.1` only. Do not deploy it to a server or expose it to any network. Every password, host and flag in this repository is fake.
-
-The UI is in Japanese. The app is self-contained and makes no outbound network calls.
+The UI is in Japanese. Every password, host and flag in this repository is fake. The app is self-contained and makes no outbound network calls.
 
 ## Quick start
 
