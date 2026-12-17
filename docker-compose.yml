@@ -1,0 +1,6 @@
+services:
+  edi:
+    build: .
+    # bind to 127.0.0.1 only - never expose to a network
+    ports:
+      - "127.0.0.1:8081:5000"
